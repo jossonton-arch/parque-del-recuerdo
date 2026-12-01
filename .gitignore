@@ -1,0 +1,11 @@
+# Local copies and the optional server
+/_backup/
+/backend/
+/.freebuff/
+/.vscode/
+/*.png
+/*.jpg
+
+node_modules/
+.env
+.env.*
